@@ -1,5 +1,7 @@
 # Weg der Wiedergutmachung
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25047080.svg)](https://doi.org/10.5281/zenodo.25047080)
+
 > **Studentischer Prototyp, kein fertiges Lernspiel.** Das Spiel ist in einem Seminar entstanden und weder vollständig ausgearbeitet noch in der Bildungspraxis erprobt. Es kann getestet, untersucht und weiterentwickelt werden.
 
 Prototyp eines digitalen Entscheidungs- und Strategiespiels zur Erinnerung an den Holocaust und zum Thema „Wiedergutmachung“, gestaltet als Laufbrettspiel mit Lebensweg. Die Spielenden erleben die Geschichte aus der Perspektive einer verfolgten Person und treffen unter Angst, Zeitdruck und Unsicherheit Entscheidungen mit moralischen Konsequenzen. Es gibt keinen klassischen Sieg, sondern unterschiedliche Lebenswege.
@@ -33,6 +35,7 @@ Studentischer **Prototyp** aus einem Seminar, kein fertiges oder geprüftes Lern
 ## Spielen und Weiterentwickeln
 
 - **Online ausprobieren:** https://remembrance-and-reparations.lovable.app/
+- **Archivierte Fassung mit DOI (Zenodo):** https://doi.org/10.5281/zenodo.25047080
 - **Lokal starten:** Node.js installieren, dann `npm install` und `npm run dev`
 - **Weiterentwickeln:** Der Code steht unter MIT-Lizenz und darf frei kopiert, verändert und erweitert werden, zum Beispiel ausgehend von den Ideen des Teams oben.
 
@@ -47,4 +50,4 @@ Dieser Prototyp ist als Open Educational Resource (OER) veröffentlicht.
 
 ### So nennen Sie das Spiel bei Nachnutzung (TULLU)
 
-> „Weg der Wiedergutmachung“ von Samuel Lauffer, Lucie Papenroth, Sophia Stranski, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://github.com/TamaraDiederichs/weg-der-wiedergutmachung
+> „Weg der Wiedergutmachung“ von Samuel Lauffer, Lucie Papenroth, Sophia Stranski, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://doi.org/10.5281/zenodo.25047080
