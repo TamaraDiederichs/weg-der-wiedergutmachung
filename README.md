@@ -42,4 +42,4 @@ Dieses Spiel ist eine Open Educational Resource (OER).
 
 ### So nennen Sie das Spiel bei Nachnutzung (TULLU)
 
-> „Weg der Wiedergutmachung“ von Samuel Lauffer, Lucie Papenroth, Sophia Stranski, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://github.com/TamaraDiederichs/remix-of-erinnerung
+> „Weg der Wiedergutmachung“ von Samuel Lauffer, Lucie Papenroth, Sophia Stranski, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://github.com/TamaraDiederichs/weg-der-wiedergutmachung
