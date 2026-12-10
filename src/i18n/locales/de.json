@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "title": "Weg der Wiedergutmachung — Ein Brettspiel der Erinnerung",
+    "description": "Digitaler Prototyp für 1–4 Spielende zur Erinnerungskultur und „Wiedergutmachung“.",
+    "ogTitle": "Weg der Wiedergutmachung",
+    "ogDescription": "Drei Level — Verfolgung, Lager, „Wiedergutmachung“."
+  },
+  "language": {
+    "label": "Sprache",
+    "de": "Deutsch",
+    "en": "Englisch"
+  },
+  "header": {
+    "eyebrow": "Spielprototyp · Erinnerungskultur · 1–4 Spielende",
+    "titleLead": "Weg der",
+    "titleAccent": "Wiedergutmachung"
+  },
+  "footer": {
+    "note": "Bildungsprototyp. Entschädigungsbeträge orientieren sich am Bundesentschädigungsgesetz (BEG, 1953/1956)."
+  },
+  "squareType": {
+    "start": "Start",
+    "end": "Ende",
+    "event": "Ereignis",
+    "decision": "Entscheidung",
+    "danger": "Gefahr",
+    "hope": "Hoffnung",
+    "action": "Aktion",
+    "checkpoint": "Wendepunkt",
+    "wait": "Aussetzfeld"
+  },
+  "board": {
+    "signStart": "Start",
+    "signNextLevel": "Nächstes Level",
+    "signGoal": "Ziel",
+    "signEnd": "Ende",
+    "remainingPrefix": "Noch ",
+    "remainingFieldSingular": " Feld bis ",
+    "remainingFieldPlural": " Felder bis ",
+    "goalFallback": "zum Ziel",
+    "hideBadge": "Versteck"
+  },
+  "hud": {
+    "turn": "Am Zug",
+    "currentField": "Aktuelles Feld",
+    "reparations": "Wiedergutmachung",
+    "points": "Punkte",
+    "players": "Spielende",
+    "singlePlayer": "Einzelspiel",
+    "inGame": "im Spiel",
+    "dice": "Würfel",
+    "diceRange": "1 – 4",
+    "action": "Aktion",
+    "figures": "Spielfiguren",
+    "wgShort": "WG"
+  },
+  "actions": {
+    "restart": "Neu beginnen",
+    "playerFinished": "{name} hat das Spiel beendet.",
+    "nextPlayer": "Nächste Spielende",
+    "hideTurn": "{name} bleibt im Versteck — Zug aussetzen",
+    "skipNotice": "{name} bleibt im Versteck und setzt aus.",
+    "advanceTo": "Weiter zu {level}",
+    "finishGame": "{name} beendet das Spiel",
+    "roll": "{name} würfeln",
+    "rolling": "Würfelt…",
+    "moving": "Bewegt sich…"
+  },
+  "tokens": {
+    "status": "L{level} · Feld {position}",
+    "hiding": " · Versteck",
+    "finished": " · Ende"
+  },
+  "log": {
+    "title": "Protokoll der Entscheidungen",
+    "count": "{count} Einträge",
+    "empty": "Noch keine Entscheidung getroffen. Würfle, um den ersten Ort zu betreten.",
+    "level": "· Level {level}"
+  },
+  "infoDialog": {
+    "waitLabel": "Aussetzfeld",
+    "note": "Aussetzfeld: Du setzt eine Runde aus. Nutze die Pause für einen historischen Moment der Reflexion.",
+    "confirm": "Verstanden — eine Runde aussetzen"
+  },
+  "eventDialog": {
+    "stats": {
+      "hoffnung": "Hoffnung",
+      "mut": "Mut",
+      "vertrauen": "Vertrauen",
+      "wiedergutmachung": "Wiedergutmachung"
+    },
+    "hideOne": "Versteck · setzt 1 Runde aus",
+    "hideMany": "Versteck · setzt {count} Runden aus",
+    "setback": "Rückschritt",
+    "fatal": "Ende",
+    "reparationBadge": "Wiedergutmachung · {form}",
+    "eventField": "Ereignisfeld",
+    "furtherForm": "Weitere Form der Wiedergutmachung",
+    "continue": "Weiterziehen"
+  },
+  "setup": {
+    "eyebrow": "Spielvorbereitung",
+    "title": "Wer betritt das Spielfeld?",
+    "intro": "Wählt eure Anzahl und eure Spielfiguren. Jede Figur ist beschädigt — wie jede Biografie, die dieses Spiel berührt. Ihr zieht abwechselnd. Wer ein Versteck betritt, setzt eine Runde aus.",
+    "countLabel": "Anzahl Spielende",
+    "playerLabel": "Spielende {index}",
+    "namePlaceholder": "Name (optional) — z. B. „Spielfigur {index}“",
+    "defaultName": "Spielfigur {index}",
+    "note": "Jede Figur erinnert an reale Verluste: an einen Schuh am Rand der Rampe, an ein Kleidungsstück im Depot, an eine versteckte Münze, an einen einzelnen Handschuh im Schnee.",
+    "start": "Spiel beginnen"
+  },
+  "symbols": {
+    "schuh": { "label": "Alter Schuh", "hint": "braun" },
+    "shirt": { "label": "Zerrissenes T-Shirt", "hint": "rosa" },
+    "muetze": { "label": "Alte Mütze", "hint": "grau" },
+    "handschuh": { "label": "Einzelner Handschuh", "hint": "orange" }
+  },
+  "intro": {
+    "skip": "Intro überspringen",
+    "scene1": { "title": "1939", "sub": "Die Welt steht in Flammen." },
+    "scene2": {
+      "lead": "Verlust.",
+      "mid": "Angst.",
+      "tail": "Flucht.",
+      "sub": "Millionen Menschen verlieren ihr Zuhause."
+    },
+    "scene3": { "title": "Du bist mittendrin.", "sub": "Jede Entscheidung kann dein Schicksal verändern." },
+    "scene4": { "title": "Gefahren lauern auf deinem Weg.", "sub": "Was wirst du tun, um zu überleben?" },
+    "scene5": { "title": "Der Würfel bestimmt deinen Weg.", "sub": "Deine Entscheidungen bestimmen dein Schicksal." },
+    "final": {
+      "eyebrow": "Ein Brettspiel der Erinnerung",
+      "titleLine1": "Weg der",
+      "titleLine2": "Wiedergutmachung",
+      "start": "Start"
+    }
+  },
+  "outro": {
+    "skip": "Outro beenden",
+    "pointsEyebrow": "Spielbilanz · Wiedergutmachungspunkte",
+    "pointsTitle": "Was bleibt am Ende?",
+    "points": "Punkte",
+    "reparationsEyebrow": "Wiedergutmachungs-Ereignisse",
+    "reparationsTitle": "Welche Form steht dir zu?",
+    "collected": "Gesammelte Wiedergutmachungs-Ereignisse",
+    "noneCollected": "Keine zusätzlichen Ereignisse — nur die Entschädigungssumme bleibt.",
+    "eventFieldLevel": "Ereignisfeld · Level {level}",
+    "endEyebrow": "Weg der Wiedergutmachung",
+    "endLine1": "Erinnerung ist keine Last.",
+    "endLine2": "Sie ist ein Auftrag.",
+    "restart": "Neu beginnen",
+    "scene1": { "title": "Stille nach dem Spiel", "sub": "Die Würfel ruhen. Was bleibt, sind Geschichten." },
+    "scene2": { "title": "Spuren auf dem Weg", "sub": "Jeder Schritt hat Folgen — über das Brett hinaus." },
+    "scene3": { "title": "Erinnerung", "sub": "Keine Summe ersetzt das, was verloren ging." }
+  },
+  "tiers": {
+    "t0": {
+      "range": "0 Punkte",
+      "title": "Schweigen",
+      "text": "Wo nichts erinnert wird, beginnt die Wiederholung.",
+      "dm": "Keine Entschädigungszahlung"
+    },
+    "t1": {
+      "range": "1 – 4 Punkte",
+      "title": "Kaum berührt",
+      "text": "Nur wenige Schritte führten zur Auseinandersetzung. Die „zweite Schuld“ (Ralph Giordano) wirkt hier weiter.",
+      "dm": "2.500 DM"
+    },
+    "t2": {
+      "range": "5 – 10 Punkte",
+      "title": "Tastende Schritte",
+      "text": "Erste Gesten der Auseinandersetzung sind erkennbar — aber Bequemlichkeit, Erschöpfung oder Misstrauen haben den Prozess gebremst.",
+      "dm": "5.000 DM"
+    },
+    "t3": {
+      "range": "11 – 15 Punkte",
+      "title": "Ernsthaft begonnen",
+      "text": "Du hast den Weg der Aufarbeitung beschritten. Vieles bleibt offen.",
+      "dm": "9.000 DM"
+    },
+    "t4": {
+      "range": "16 – 25 Punkte",
+      "title": "Substantielle Wiedergutmachung",
+      "text": "Du hast wesentliche Schritte getan: Restitution, Aussage, Vermittlung an die Nachgeborenen.",
+      "dm": "14.000 DM"
+    },
+    "t5": {
+      "range": "26 – 40 Punkte",
+      "title": "Tiefgreifende Auseinandersetzung",
+      "text": "Du hast dich der Geschichte nicht entzogen — als Zeug*in, als Stimme, als Antragsteller*in.",
+      "dm": "17.000 DM"
+    },
+    "t6": {
+      "range": "Mehr als 40 Punkte",
+      "title": "Wache Erinnerung",
+      "text": "Du hast Verantwortung als Haltung getragen — über Jahrzehnte, gegen Bequemlichkeit. Und doch ist nichts „wiedergutgemacht“. Es gibt keinen Schlussstrich, aber es gibt eine Praxis der Erinnerung.",
+      "dm": "über 20.000 DM"
+    }
+  }
+}

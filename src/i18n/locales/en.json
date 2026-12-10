@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "title": "Paths of Reparation — A Board Game of Remembrance",
+    "description": "A digital prototype for 1–4 players on Holocaust remembrance and the idea of “reparation”.",
+    "ogTitle": "Paths of Reparation",
+    "ogDescription": "Three levels — Persecution, The Camp, “Reparation”."
+  },
+  "language": {
+    "label": "Language",
+    "de": "German",
+    "en": "English"
+  },
+  "header": {
+    "eyebrow": "Game prototype · Culture of remembrance · 1–4 players",
+    "titleLead": "Paths of",
+    "titleAccent": "Reparation"
+  },
+  "footer": {
+    "note": "Educational prototype. Compensation amounts follow the German Federal Compensation Law (BEG, 1953/1956)."
+  },
+  "squareType": {
+    "start": "Start",
+    "end": "End",
+    "event": "Event",
+    "decision": "Decision",
+    "danger": "Danger",
+    "hope": "Hope",
+    "action": "Action",
+    "checkpoint": "Turning point",
+    "wait": "Pause field"
+  },
+  "board": {
+    "signStart": "Start",
+    "signNextLevel": "Next level",
+    "signGoal": "Goal",
+    "signEnd": "End",
+    "remainingPrefix": "",
+    "remainingFieldSingular": " field left until ",
+    "remainingFieldPlural": " fields left until ",
+    "goalFallback": "the finish",
+    "hideBadge": "Hiding"
+  },
+  "hud": {
+    "turn": "Current turn",
+    "currentField": "Current field",
+    "reparations": "Reparation",
+    "points": "Points",
+    "players": "Players",
+    "singlePlayer": "solo game",
+    "inGame": "in play",
+    "dice": "Dice",
+    "diceRange": "1 – 4",
+    "action": "Action",
+    "figures": "Game pieces",
+    "wgShort": "RP"
+  },
+  "actions": {
+    "restart": "Start again",
+    "playerFinished": "{name} has finished the game.",
+    "nextPlayer": "Next player",
+    "hideTurn": "{name} stays hidden — skip turn",
+    "skipNotice": "{name} stays in hiding and skips this turn.",
+    "advanceTo": "Continue to {level}",
+    "finishGame": "{name} finishes the game",
+    "roll": "{name}, roll the dice",
+    "rolling": "Rolling…",
+    "moving": "Moving…"
+  },
+  "tokens": {
+    "status": "L{level} · Field {position}",
+    "hiding": " · hiding",
+    "finished": " · finished"
+  },
+  "log": {
+    "title": "Record of decisions",
+    "count": "{count} entries",
+    "empty": "No decision made yet. Roll the dice to reach the first place.",
+    "level": "· Level {level}"
+  },
+  "infoDialog": {
+    "waitLabel": "Pause field",
+    "note": "Pause field: you skip one turn. Use the pause for a historical moment of reflection.",
+    "confirm": "Understood — skip one turn"
+  },
+  "eventDialog": {
+    "stats": {
+      "hoffnung": "Hope",
+      "mut": "Courage",
+      "vertrauen": "Trust",
+      "wiedergutmachung": "Reparation"
+    },
+    "hideOne": "Hiding · skip 1 turn",
+    "hideMany": "Hiding · skip {count} turns",
+    "setback": "Setback",
+    "fatal": "End",
+    "reparationBadge": "Reparation · {form}",
+    "eventField": "Event field",
+    "furtherForm": "Additional form of reparation",
+    "continue": "Move on"
+  },
+  "setup": {
+    "eyebrow": "Game setup",
+    "title": "Who steps onto the board?",
+    "intro": "Choose how many of you are playing and pick your game pieces. Every piece is damaged — like every life story this game touches. You take turns. Anyone who enters a hiding place misses one turn.",
+    "countLabel": "Number of players",
+    "playerLabel": "Player {index}",
+    "namePlaceholder": "Name (optional) — e.g. “Piece {index}”",
+    "defaultName": "Piece {index}",
+    "note": "Each piece recalls a real loss: a shoe at the edge of the ramp, a garment in a storeroom, a hidden coin, a single glove in the snow.",
+    "start": "Begin the game"
+  },
+  "symbols": {
+    "schuh": { "label": "Worn shoe", "hint": "brown" },
+    "shirt": { "label": "Torn T-shirt", "hint": "pink" },
+    "muetze": { "label": "Old cap", "hint": "grey" },
+    "handschuh": { "label": "Single glove", "hint": "orange" }
+  },
+  "intro": {
+    "skip": "Skip intro",
+    "scene1": { "title": "1939", "sub": "The world is in flames." },
+    "scene2": {
+      "lead": "Loss.",
+      "mid": "Fear.",
+      "tail": "Flight.",
+      "sub": "Millions of people lose their homes."
+    },
+    "scene3": { "title": "You are in the middle of it.", "sub": "Every decision can change your fate." },
+    "scene4": { "title": "Dangers lie along your path.", "sub": "What will you do to survive?" },
+    "scene5": { "title": "The dice decide your path.", "sub": "Your decisions decide your fate." },
+    "final": {
+      "eyebrow": "A board game of remembrance",
+      "titleLine1": "Paths of",
+      "titleLine2": "Reparation",
+      "start": "Start"
+    }
+  },
+  "outro": {
+    "skip": "End outro",
+    "pointsEyebrow": "Final tally · Reparation points",
+    "pointsTitle": "What remains in the end?",
+    "points": "Points",
+    "reparationsEyebrow": "Reparation events",
+    "reparationsTitle": "Which form are you entitled to?",
+    "collected": "Reparation events collected",
+    "noneCollected": "No additional events — only the compensation sum remains.",
+    "eventFieldLevel": "Event field · Level {level}",
+    "endEyebrow": "Paths of Reparation",
+    "endLine1": "Remembrance is not a burden.",
+    "endLine2": "It is a responsibility.",
+    "restart": "Start again",
+    "scene1": { "title": "Silence after the game", "sub": "The dice come to rest. What remains are stories." },
+    "scene2": { "title": "Traces along the way", "sub": "Every step has consequences — beyond the board." },
+    "scene3": { "title": "Remembrance", "sub": "No sum replaces what was lost." }
+  },
+  "tiers": {
+    "t0": {
+      "range": "0 points",
+      "title": "Silence",
+      "text": "Where nothing is remembered, repetition begins.",
+      "dm": "No compensation payment"
+    },
+    "t1": {
+      "range": "1 – 4 points",
+      "title": "Barely touched",
+      "text": "Only a few steps led towards facing the past. What Ralph Giordano called the “second guilt” lives on here.",
+      "dm": "2,500 DM"
+    },
+    "t2": {
+      "range": "5 – 10 points",
+      "title": "Tentative steps",
+      "text": "First gestures of engagement are visible — but convenience, exhaustion or mistrust slowed the process down.",
+      "dm": "5,000 DM"
+    },
+    "t3": {
+      "range": "11 – 15 points",
+      "title": "Seriously begun",
+      "text": "You set out on the path of working through the past. Much remains unresolved.",
+      "dm": "9,000 DM"
+    },
+    "t4": {
+      "range": "16 – 25 points",
+      "title": "Substantial reparation",
+      "text": "You took meaningful steps: restitution, testimony, passing the story on to later generations.",
+      "dm": "14,000 DM"
+    },
+    "t5": {
+      "range": "26 – 40 points",
+      "title": "Profound engagement",
+      "text": "You did not turn away from history — as a witness, as a voice, as a claimant.",
+      "dm": "17,000 DM"
+    },
+    "t6": {
+      "range": "More than 40 points",
+      "title": "Vigilant remembrance",
+      "text": "You carried responsibility as an attitude — for decades, against convenience. And still nothing has been “made good”. There is no closing line, but there is a practice of remembrance.",
+      "dm": "more than 20,000 DM"
+    }
+  }
+}
